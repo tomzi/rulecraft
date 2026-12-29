@@ -26,6 +26,23 @@ A Jira administrator installs Rulecraft from the Atlassian Marketplace. There is
 
 If you select **Stop the rule if the result is empty**, the rule ends with an error instead of continuing with an empty text.
 
+## Write in Jira's own fields, with the Chrome extension
+
+The action is not always the best place to write: a comment, an email or a condition has its own field in Jira. The free [Rulecraft extension for Chrome](https://chromewebstore.google.com/detail/hibephkgnocngnkpmmialjnieafnhoko) opens the same editor right next to these fields, and we recommend installing it too.
+
+1. Install [Rulecraft from the Chrome Web Store](https://chromewebstore.google.com/detail/hibephkgnocngnkpmmialjnieafnhoko). Each person installs it for themselves.
+2. Reload the Jira tab if it was already open, then open an automation rule.
+3. Click in a text field. An **Editor** button appears next to it.
+4. Write your text and check the result.
+5. Click **Write to this field**. Rulecraft writes the text into the Jira field. Save the rule as usual.
+
+The extension can do two more things:
+
+- fill in both sides of Jira's **{{smart values}} condition**, with **Fill in the condition**;
+- check an AQL query while you type it in the **Lookup objects** action.
+
+The Jira app and the extension work independently: you can use one without the other. If your company manages Chrome, your administrator may have to allow the extension.
+
 ## Examples
 
 - A due date that is easy to read: `{{issue.duedate.format("d MMM yyyy")}}`
@@ -110,6 +127,7 @@ Before you uninstall Rulecraft, remove the **Create a smart value** action from 
 - **The action is not in the list:** wait up to 20 minutes after the installation, then reload the page.
 - **No test work items:** choose another project, or add a work item by its key.
 - **The preview and the audit log differ:** check that you compare the same work item, and that a date is not in another time zone. If they still differ, please tell us.
+- **The Editor button does not appear:** reload the Jira page after you install or update the extension, then click in the text field again.
 - **Assets cannot be read:** check that your site has Assets and that you can open the schema in Jira.
 
 {% endraw %}
