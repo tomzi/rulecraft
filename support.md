@@ -18,6 +18,10 @@ We answer within 2 business days, Monday to Friday, Central European Time.
 
 Please do not send passwords, API tokens or personal data that is not needed to understand the problem.
 
+## Before writing
+
+Many questions are answered in the [documentation](documentation.html), in particular its Troubleshooting section.
+
 ## Security issues
 
 To report a security vulnerability, write to [info@ths-enterprise.be](mailto:info@ths-enterprise.be) with "Security" in the subject. Please do not disclose it publicly before we have answered.
