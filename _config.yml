@@ -1,0 +1,12 @@
+# Public pages of Rulecraft (privacy policy, terms, support), served by GitHub Pages
+# from a separate public repository.
+title: Rulecraft
+description: Supercharged smart values and AQL for Jira automation.
+theme: minima
+lang: en
+exclude:
+  - README.md
+header_pages:
+  - support.md
+  - privacy.md
+  - terms.md
